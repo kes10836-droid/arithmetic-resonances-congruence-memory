@@ -1,4 +1,3 @@
-
 name: Reproducibility Audit (XI-G..XI-M)
 
 on:
@@ -29,8 +28,16 @@ jobs:
           python -m pip install --upgrade pip
           pip install numpy
 
-      - name: Run full verification suite (XI-G through XI-M + X)
+      - name: Stage code/ and results/ layout if flat
         run: |
-          VERIFY_SCRIPT=$(find . -maxdepth 3 -name "verify_all.py" | head -n 1)
-          echo "Running $VERIFY_SCRIPT"
-          python "$VERIFY_SCRIPT"
+          if [ ! -d code ]; then
+            mkdir -p code
+            cp verify_XI_*.py verify_article_extra.py code/ 2>/dev/null || true
+          fi
+          if [ ! -d results ]; then
+            mkdir -p results
+            cp *.json results/ 2>/dev/null || true
+          fi
+
+      - name: Run full verification suite (XI-G through XI-M + X)
+        run: python verify_all.py
