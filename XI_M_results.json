@@ -1,0 +1,650 @@
+{
+  "status": "PASS",
+  "two_jet_certificates": [
+    {
+      "p": 7,
+      "degree5_immediate": 5,
+      "degree5_delayed": 1,
+      "basis_pivots_degree5": [
+        [
+          "A",
+          0
+        ],
+        [
+          "B",
+          1
+        ],
+        [
+          "AB",
+          8
+        ],
+        [
+          "AAB",
+          16
+        ],
+        [
+          "ABB",
+          24
+        ],
+        [
+          "AAAB",
+          32
+        ],
+        [
+          "AABB",
+          56
+        ],
+        [
+          "ABBB",
+          57
+        ],
+        [
+          "AAAAB",
+          40
+        ],
+        [
+          "AAABB",
+          448
+        ],
+        [
+          "AABAB",
+          464
+        ],
+        [
+          "AABBB",
+          456
+        ],
+        [
+          "ABABB",
+          472
+        ],
+        [
+          "ABBBB/p",
+          2
+        ]
+      ],
+      "degree6_immediate": 1,
+      "degree6_delayed": 2,
+      "basis_pivots_degree6": [
+        [
+          "A",
+          0
+        ],
+        [
+          "B",
+          1
+        ],
+        [
+          "AB",
+          8
+        ],
+        [
+          "AAB",
+          16
+        ],
+        [
+          "ABB",
+          24
+        ],
+        [
+          "AAAB",
+          32
+        ],
+        [
+          "AABB",
+          56
+        ],
+        [
+          "ABBB",
+          57
+        ],
+        [
+          "AAAAB",
+          40
+        ],
+        [
+          "AAABB",
+          448
+        ],
+        [
+          "AABAB",
+          464
+        ],
+        [
+          "AABBB",
+          456
+        ],
+        [
+          "ABABB",
+          472
+        ],
+        [
+          "ABBBB/p",
+          2
+        ],
+        [
+          "AAAAAB",
+          904
+        ],
+        [
+          "AAAABB/p",
+          480
+        ],
+        [
+          "AAABBB/p",
+          488
+        ]
+      ]
+    },
+    {
+      "p": 11,
+      "degree5_immediate": 6,
+      "degree5_delayed": 0,
+      "basis_pivots_degree5": [
+        [
+          "A",
+          0
+        ],
+        [
+          "B",
+          1
+        ],
+        [
+          "AB",
+          12
+        ],
+        [
+          "AAB",
+          24
+        ],
+        [
+          "ABB",
+          132
+        ],
+        [
+          "AAAB",
+          36
+        ],
+        [
+          "AABB",
+          48
+        ],
+        [
+          "ABBB",
+          1584
+        ],
+        [
+          "AAAAB",
+          60
+        ],
+        [
+          "AAABB",
+          133
+        ],
+        [
+          "AABAB",
+          1596
+        ],
+        [
+          "AABBB",
+          1608
+        ],
+        [
+          "ABABB",
+          1620
+        ],
+        [
+          "ABBBB",
+          1632
+        ]
+      ]
+    },
+    {
+      "p": 13,
+      "degree5_immediate": 5,
+      "degree5_delayed": 1,
+      "basis_pivots_degree5": [
+        [
+          "A",
+          0
+        ],
+        [
+          "B",
+          1
+        ],
+        [
+          "AB",
+          14
+        ],
+        [
+          "AAB",
+          28
+        ],
+        [
+          "ABB",
+          42
+        ],
+        [
+          "AAAB",
+          56
+        ],
+        [
+          "AABB",
+          183
+        ],
+        [
+          "ABBB",
+          182
+        ],
+        [
+          "AAAAB",
+          70
+        ],
+        [
+          "AAABB",
+          2548
+        ],
+        [
+          "AABAB",
+          2562
+        ],
+        [
+          "AABBB",
+          2576
+        ],
+        [
+          "ABBBB",
+          2590
+        ],
+        [
+          "ABABB/p",
+          2
+        ]
+      ]
+    },
+    {
+      "p": 17,
+      "degree5_immediate": 6,
+      "degree5_delayed": 0,
+      "basis_pivots_degree5": [
+        [
+          "A",
+          0
+        ],
+        [
+          "B",
+          1
+        ],
+        [
+          "AB",
+          18
+        ],
+        [
+          "AAB",
+          54
+        ],
+        [
+          "ABB",
+          36
+        ],
+        [
+          "AAAB",
+          72
+        ],
+        [
+          "AABB",
+          306
+        ],
+        [
+          "ABBB",
+          307
+        ],
+        [
+          "AAAAB",
+          90
+        ],
+        [
+          "AAABB",
+          5508
+        ],
+        [
+          "AABAB",
+          5526
+        ],
+        [
+          "AABBB",
+          5562
+        ],
+        [
+          "ABABB",
+          5544
+        ],
+        [
+          "ABBBB",
+          11016
+        ]
+      ]
+    },
+    {
+      "p": 19,
+      "degree5_immediate": 5,
+      "degree5_delayed": 1,
+      "basis_pivots_degree5": [
+        [
+          "A",
+          0
+        ],
+        [
+          "B",
+          1
+        ],
+        [
+          "AB",
+          20
+        ],
+        [
+          "AAB",
+          40
+        ],
+        [
+          "ABB",
+          60
+        ],
+        [
+          "AAAB",
+          80
+        ],
+        [
+          "AABB",
+          380
+        ],
+        [
+          "ABBB",
+          381
+        ],
+        [
+          "AAAAB",
+          100
+        ],
+        [
+          "AAABB",
+          7600
+        ],
+        [
+          "AABAB",
+          7620
+        ],
+        [
+          "AABBB",
+          7640
+        ],
+        [
+          "ABBBB",
+          7660
+        ],
+        [
+          "ABABB/p",
+          2
+        ]
+      ]
+    }
+  ],
+  "direct_log_lattice_checks": [
+    {
+      "p": 7,
+      "s": 1,
+      "h_max": 12,
+      "hall_columns": 23,
+      "birth_depths": [
+        1,
+        1,
+        3,
+        5,
+        5,
+        7,
+        7,
+        7,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10,
+        10,
+        11,
+        11
+      ],
+      "log_p_group_size": 81,
+      "profile": [
+        0,
+        2,
+        4,
+        7,
+        10,
+        15,
+        20,
+        28,
+        36,
+        49,
+        64,
+        81
+      ]
+    },
+    {
+      "p": 7,
+      "s": 2,
+      "h_max": 18,
+      "hall_columns": 23,
+      "birth_depths": [
+        2,
+        2,
+        5,
+        8,
+        8,
+        11,
+        11,
+        11,
+        14,
+        14,
+        14,
+        14,
+        14,
+        15,
+        16,
+        17,
+        17
+      ],
+      "log_p_group_size": 113,
+      "profile": [
+        0,
+        0,
+        2,
+        4,
+        6,
+        9,
+        12,
+        15,
+        20,
+        25,
+        30,
+        38,
+        46,
+        54,
+        67,
+        81,
+        96,
+        113
+      ]
+    },
+    {
+      "p": 11,
+      "s": 1,
+      "h_max": 11,
+      "hall_columns": 14,
+      "birth_depths": [
+        1,
+        1,
+        3,
+        5,
+        5,
+        7,
+        7,
+        7,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "log_p_group_size": 64,
+      "profile": [
+        0,
+        2,
+        4,
+        7,
+        10,
+        15,
+        20,
+        28,
+        36,
+        50,
+        64
+      ]
+    },
+    {
+      "p": 13,
+      "s": 1,
+      "h_max": 11,
+      "hall_columns": 14,
+      "birth_depths": [
+        1,
+        1,
+        3,
+        5,
+        5,
+        7,
+        7,
+        7,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "log_p_group_size": 63,
+      "profile": [
+        0,
+        2,
+        4,
+        7,
+        10,
+        15,
+        20,
+        28,
+        36,
+        49,
+        63
+      ]
+    },
+    {
+      "p": 17,
+      "s": 1,
+      "h_max": 11,
+      "hall_columns": 14,
+      "birth_depths": [
+        1,
+        1,
+        3,
+        5,
+        5,
+        7,
+        7,
+        7,
+        9,
+        9,
+        9,
+        9,
+        9,
+        9
+      ],
+      "log_p_group_size": 64,
+      "profile": [
+        0,
+        2,
+        4,
+        7,
+        10,
+        15,
+        20,
+        28,
+        36,
+        50,
+        64
+      ]
+    },
+    {
+      "p": 19,
+      "s": 1,
+      "h_max": 11,
+      "hall_columns": 14,
+      "birth_depths": [
+        1,
+        1,
+        3,
+        5,
+        5,
+        7,
+        7,
+        7,
+        9,
+        9,
+        9,
+        9,
+        9,
+        10
+      ],
+      "log_p_group_size": 63,
+      "profile": [
+        0,
+        2,
+        4,
+        7,
+        10,
+        15,
+        20,
+        28,
+        36,
+        49,
+        63
+      ]
+    }
+  ],
+  "repeated_resonance_leading_checks": [
+    {
+      "p": 5,
+      "s": 1,
+      "q": 2,
+      "first_depth": 6,
+      "repeat_depth": 13,
+      "repeat_coefficient": 1
+    },
+    {
+      "p": 5,
+      "s": 1,
+      "q": 3,
+      "first_depth": 6,
+      "repeat_depth": 20,
+      "repeat_coefficient": 1
+    },
+    {
+      "p": 7,
+      "s": 1,
+      "q": 2,
+      "first_depth": 10,
+      "repeat_depth": 21,
+      "repeat_coefficient": 1
+    }
+  ]
+}

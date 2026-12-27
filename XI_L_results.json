@@ -1,0 +1,139 @@
+{
+  "status": "PASS",
+  "mixed_words": [
+    {
+      "p": 5,
+      "word_checks_each_matrix_family": 510,
+      "longest_word": 8,
+      "resonance_words": 272
+    },
+    {
+      "p": 7,
+      "word_checks_each_matrix_family": 168,
+      "longest_word": 12,
+      "resonance_words": 71
+    },
+    {
+      "p": 11,
+      "word_checks_each_matrix_family": 60,
+      "longest_word": 10,
+      "resonance_words": 6
+    },
+    {
+      "p": 13,
+      "word_checks_each_matrix_family": 72,
+      "longest_word": 12,
+      "resonance_words": 6
+    }
+  ],
+  "regular_graded_certificates": [
+    {
+      "p": 7,
+      "flattened_rank": 8,
+      "leading_constants": [
+        "3",
+        "-9/4",
+        "-18",
+        "-27/32",
+        "-135/4",
+        "-216"
+      ],
+      "graded_checks": 20
+    },
+    {
+      "p": 11,
+      "flattened_rank": 8,
+      "leading_constants": [
+        "3",
+        "-9/4",
+        "-18",
+        "-27/32",
+        "-135/4",
+        "-216"
+      ],
+      "graded_checks": 20
+    },
+    {
+      "p": 13,
+      "flattened_rank": 8,
+      "leading_constants": [
+        "3",
+        "-9/4",
+        "-18",
+        "-27/32",
+        "-135/4",
+        "-216"
+      ],
+      "graded_checks": 20
+    },
+    {
+      "p": 17,
+      "flattened_rank": 8,
+      "leading_constants": [
+        "3",
+        "-9/4",
+        "-18",
+        "-27/32",
+        "-135/4",
+        "-216"
+      ],
+      "graded_checks": 20
+    }
+  ],
+  "lie_resonances": [
+    {
+      "p": 5,
+      "degree": 4,
+      "valuation": 2,
+      "leading_scalar": 4
+    },
+    {
+      "p": 5,
+      "degree": 8,
+      "valuation": 5,
+      "leading_scalar": 4
+    },
+    {
+      "p": 7,
+      "degree": 6,
+      "valuation": 4,
+      "leading_scalar": 3
+    },
+    {
+      "p": 7,
+      "degree": 12,
+      "valuation": 9,
+      "leading_scalar": 3
+    },
+    {
+      "p": 11,
+      "degree": 10,
+      "valuation": 8,
+      "leading_scalar": 3
+    },
+    {
+      "p": 13,
+      "degree": 12,
+      "valuation": 10,
+      "leading_scalar": 5
+    }
+  ],
+  "group_resonances": [
+    {
+      "p": 5,
+      "s": 1,
+      "degree": 4,
+      "group_valuation": 6,
+      "first_detecting_precision_h": 7,
+      "leading_scalar": 4
+    },
+    {
+      "p": 7,
+      "s": 1,
+      "degree": 6,
+      "group_valuation": 10,
+      "first_detecting_precision_h": 11,
+      "leading_scalar": 3
+    }
+  ]
+}

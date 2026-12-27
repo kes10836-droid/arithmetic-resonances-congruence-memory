@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite the accompanying manuscript and verification package."
+title: "Arithmetic Resonances and Congruence Memory in Structured p-Adic Matrix Groups"
+authors:
+  - family-names: Kiselov
+    given-names: Aleksandr
+    affiliation: "Independent researcher, Ukraine"
+version: "1.0-draft"
+type: software
+keywords:
+  - p-adic matrix groups
+  - congruence filtration
+  - cyclotomic lattices
+  - arithmetic resonances
+  - Smith normal form
+  - subsequence signatures

@@ -1,0 +1,42 @@
+{
+  "G": {
+    "status": "PASS",
+    "reference_match": true,
+    "seconds": 1.686
+  },
+  "H": {
+    "status": "PASS",
+    "reference_match": true,
+    "seconds": 1.264
+  },
+  "I": {
+    "status": "PASS",
+    "reference_match": true,
+    "seconds": 3.068
+  },
+  "J": {
+    "status": "PASS",
+    "reference_match": true,
+    "seconds": 5.905
+  },
+  "K": {
+    "status": "PASS",
+    "reference_match": true,
+    "seconds": 6.825
+  },
+  "L": {
+    "status": "PASS",
+    "reference_match": true,
+    "seconds": 2.801
+  },
+  "M": {
+    "status": "PASS",
+    "reference_match": true,
+    "seconds": 27.008
+  },
+  "X": {
+    "status": "PASS",
+    "reference_match": true,
+    "seconds": 0.084
+  }
+}
