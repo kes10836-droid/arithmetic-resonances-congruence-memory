@@ -1,1 +1,36 @@
 
+name: Reproducibility Audit (XI-G..XI-M)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install NumPy
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy
+
+      - name: Run full verification suite (XI-G through XI-M + X)
+        run: |
+          VERIFY_SCRIPT=$(find . -maxdepth 3 -name "verify_all.py" | head -n 1)
+          echo "Running $VERIFY_SCRIPT"
+          python "$VERIFY_SCRIPT"
